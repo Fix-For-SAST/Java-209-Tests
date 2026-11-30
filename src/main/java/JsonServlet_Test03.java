@@ -12,7 +12,7 @@ public class JsonServlet_Test03 extends HttpServlet {
             resp.getWriter().println("JSON parsed successfully");
 
         } catch (Exception e) {
-            resp.getWriter().println("JSON parse failed: " + e.getMessage());
+            resp.getWriter().println("JSON parse failed: Invalid JSON format");
         }
     }
 }
