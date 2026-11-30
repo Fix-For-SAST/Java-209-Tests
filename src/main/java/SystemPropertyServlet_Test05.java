@@ -10,7 +10,7 @@ public class SystemPropertyServlet_Test05 extends HttpServlet {
             throw new RuntimeException("Forced failure");
         } catch (Exception e) {
 
-            response.getWriter().println("Error occurred: " + e.getMessage());
+            response.getWriter().println("An error occurred while processing your request.");
         }
     }
 }

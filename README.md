@@ -5,7 +5,7 @@ This consolidated folder contains all 5 Java CWE-209 (Information Exposure Throu
 
 ## Consolidation Details
 
-### Before
+### Before.
 - `java-cwe209-01/` with pom.xml (Jakarta Servlet, SLF4J)
 - `java-cwe209-02/` with pom.xml (Jakarta Servlet)
 - `java-cwe209-03/` with pom.xml (Jakarta Servlet, Jackson, Spring)

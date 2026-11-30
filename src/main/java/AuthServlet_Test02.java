@@ -14,7 +14,7 @@ public class AuthServlet_Test02 extends HttpServlet {
             resp.getWriter().println("Login successful!");
         } catch (SecurityException e) {
 
-            resp.getWriter().println("Authentication failed: " + e.getMessage());
+            resp.getWriter().println("Authentication failed: Invalid credentials");
         }
     }
 }
